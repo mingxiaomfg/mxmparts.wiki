@@ -13,4 +13,4 @@ We provide a wide range of machining services, can satisfy the customer many typ
 
 Rapid Response | Fast Quote | Low Price | High Quality
 
-If you need custom any [metal parts or plastic parts] (https://www.mxmparts.com/metal-stamping-parts/),Welcome contact us to Start a business relastionship base on Friendly & Mutual Benefit.
+If you need custom any [metal parts or plastic parts](https://www.mxmparts.com),Welcome contact us to Start a business relastionship base on Friendly & Mutual Benefit.
