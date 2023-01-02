@@ -1,5 +1,5 @@
 
-# China Supplier Custom Metal Stamping Parts & CNC Turned Parts
+# China Supplier Custom Metal Stamping Parts & CNC Turned Parts 
 
 Ming Xiao Manufacturing Co., Ltd.is professional ISO9001 certificated Metal Parts & Plastic Parts manufacturer, Located in China Ningbo,Specialize in Services of Precision CNC Turning,CNC Milling and all machining services,Sheet Metal Stamping,Tube Frames Fabricating, Plastic Injection Molding & Plastic Extrusion.
 
@@ -13,4 +13,4 @@ We provide a wide range of machining services, can satisfy the customer many typ
 
 Rapid Response | Fast Quote | Low Price | High Quality
 
-If you need custom any metal parts or plastic parts,Welcome contact us to Start a business relastionship base on Friendly & Mutual Benefit.
+If you need custom any [metal parts or plastic parts] (https://www.mxmparts.com/metal-stamping-parts/),Welcome contact us to Start a business relastionship base on Friendly & Mutual Benefit.
