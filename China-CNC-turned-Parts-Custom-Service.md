@@ -1,1 +1,2 @@
 ![China CNC turned Parts Custom Service](https://www.mxmparts.com/wp-content/uploads/2018/05/CNC-Turned-Parts-1.jpg)
+[Custom Carbon Steel, Stainless Steel, Aluminum, Copper & Brass Turned Parts, Stamping Parts in China](https://www.mxmparts.com) Ming Xiao Mfg
